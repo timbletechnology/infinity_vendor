@@ -115,7 +115,7 @@ SERVER      = "https://byteinfralabs.com"
 API_KEY     = "p32h31DSMkTdvW4YuMwF42XzaujLwW_itH9sU5lAsT4"
 ENC_KEY     = "uXx7w1kmtnYTKw2qCV-w_dy4iDaCvBgD"
 HMAC_SECRET = "D1QebBVpfNsQk6z2r61UhW5y5_bzow67"
-LOCAL_PORT  = 5000
+LOCAL_PORT  = 5001
 # ═══════════════════════════════════════════════════════════
 
 
